@@ -6,7 +6,7 @@ var mx;
 var my;
 var value;
 
-
+//teste
 async function setup() {
     createCanvas(464*2, 260*2);
     fundoTela = await loadImage("assets/background.jpg");
